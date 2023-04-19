@@ -33,8 +33,19 @@ export default {
 }
 ```
 
+### Nuxt 3
+Create a plugin file `plugins/mdtoast.client.js`.
+```javascript
+import vueToast from '@dmuy/toast/vue3-toast'
+
+export default defineNuxtPlugin((nuxtApp) => {
+  nuxtApp.vueApp.use(vueToast)
+})
+```
+*Note: This method is not yet tested.*
+
 ## Usage
-### Nuxt 2, Vue 2, Vue 3 Options API
+### Options API
 In your components or pages, you can access the `mdtoast()` as `this.$mdtoast()`
 ```javascript
 // script
@@ -48,7 +59,7 @@ export default {
 }
 ```
 
-### Vue 3 Composition API
+### Composition API
 In your `<script setup>`
 ```javascript
 import { inject } from 'vue'
