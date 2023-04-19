@@ -4,7 +4,7 @@ Call `mdtoast()`:
 mdtoast('This is a toast message.');
 ```
 
-## Using configurations
+## Configurations
 Below is an example of storing your toast in a variable for future reuse:
 ```javascript
 // Initializes default toast with duration of 10 seconds (this will not show the toast since init is set to true)
