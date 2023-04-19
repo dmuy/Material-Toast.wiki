@@ -46,3 +46,9 @@ mdtoast('Message archived.', {
   }
 });
 ```
+
+## Remember
+Comment or remove the line shown below in the css file if you already have a link to the Roboto font.
+```css
+@import url('https://fonts.googleapis.com/css?family=Roboto:400,500');
+```
