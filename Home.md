@@ -1,6 +1,6 @@
 Welcome to the Material-Toast wiki!
 
-### Contents
+## Contents
 * [Installation](Installation)
 * [Options](Options)
 * [Usage](Usage)
