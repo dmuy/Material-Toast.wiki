@@ -1,4 +1,4 @@
-## Register
+## Plugin
 ### Vue 2
 In your `app.js`
 ```javascript
