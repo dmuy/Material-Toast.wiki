@@ -21,7 +21,7 @@ const app = createApp({
 app.use(vueToast)
 ```
 
-### Nuxt 2
+### Nuxt
 In the `plugins` folder, create `mdtoast.js` and paste the Vue 2 script above.
 
 In `nuxt.config.js`
