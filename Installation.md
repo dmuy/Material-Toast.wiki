@@ -4,10 +4,18 @@ Install via npm:
 npm i @dmuy/toast
 ```
 
-Include in your app
+Include in your app:
 ```javascript
 import '@dmuy/toast/dist/mdtoast.css'
 import mdtoast from '@dmuy/toast'
+```
+
+The package has an ES module build for bundlers and a UMD build for `require()` and `<script>` tags. Bundlers pick the right one automatically.
+
+### TypeScript
+Type definitions are included; no `@types` package is needed.
+```typescript
+import mdtoast, { type MDToast, type ToastOptions } from '@dmuy/toast'
 ```
 
 ## CDN
@@ -29,7 +37,12 @@ For production, use the minified version by adding `.min` to the file name (i.e.
 ## Local Copy
 Copy `mdtoast.css` and `mdtoast.js` (or the minified versions `*.min.js` and `*.min.css`) in the `dist` folder and include in your app:
 ```html
-<link rel="stylesheet" type="text/css" href="{path-to}/mdtoast.css">
-<script type="text/javascript" src="{path-to}/mdtoast.js"></script>
+<link rel="stylesheet" href="{path-to}/mdtoast.css">
+<script src="{path-to}/mdtoast.js"></script>
 ```
 ***Note: Replace `{path-to}` with the absolute or relative path to where you copied the css and js files.***
+
+The script adds a global `mdtoast` function.
+
+## Browser support
+Current versions of Chrome, Edge, Firefox and Safari. Internet Explorer is not supported (use v2).
